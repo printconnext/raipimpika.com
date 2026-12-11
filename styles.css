@@ -773,6 +773,11 @@ button {
   color: var(--ink-soft);
 }
 
+.parking-map-link {
+  margin-top: 1.25rem;
+  align-self: flex-start;
+}
+
 /* ---------- Gallery ---------- */
 .gallery-section {
   background: var(--bg-soft);
@@ -855,6 +860,93 @@ button {
   color: #fff;
   font-size: 0.86rem;
   font-weight: 500;
+}
+
+/* ---------- Location / Map ---------- */
+.location-section {
+  background: var(--bg);
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: clamp(1.75rem, 4vw, 3.25rem);
+  align-items: center;
+}
+
+.location-detail-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.4rem;
+}
+
+.location-pin-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--sage-tint);
+  color: var(--forest);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.location-pin-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.location-detail-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.location-detail-label {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.location-detail-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--forest);
+}
+
+.location-coords {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+.location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.location-map-wrap {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--line-soft);
+  box-shadow: var(--shadow-md);
+  background: var(--bg-soft);
+  aspect-ratio: 16 / 11;
+  min-height: 320px;
+}
+
+.location-map-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* ---------- Contact ---------- */
@@ -1203,6 +1295,7 @@ button {
   }
 
   .overview-grid,
+  .location-grid,
   .contact-card,
   .parking-feature {
     grid-template-columns: 1fr;
@@ -1231,8 +1324,14 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .channel-card {
+  .channel-card,
+  .location-detail-card {
     flex-wrap: wrap;
+  }
+
+  .location-map-wrap {
+    aspect-ratio: 4 / 3;
+    min-height: 280px;
   }
 
   .channel-actions {

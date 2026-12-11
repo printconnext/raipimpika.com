@@ -38,6 +38,7 @@
         <a href="#rooms">ห้องพักและพื้นที่</a>
         <a href="#amenities">สิ่งอำนวยความสะดวก</a>
         <a href="#gallery">แกลเลอรี</a>
+        <a href="#location">แผนที่</a>
         <a href="#contact">ติดต่อจองที่พัก</a>
       </nav>
 
@@ -65,6 +66,7 @@
         <a href="#rooms">ห้องพักและพื้นที่</a>
         <a href="#amenities">สิ่งอำนวยความสะดวก</a>
         <a href="#gallery">แกลเลอรี</a>
+        <a href="#location">แผนที่</a>
         <a href="#contact">ติดต่อจองที่พัก</a>
         <div class="mobile-menu-cta">
           <a href="tel:0995965456" class="btn btn-outline">โทร 099 596 5456</a>
@@ -367,6 +369,10 @@
               สามารถนำรถเข้ามาจอดภายในบริเวณบ้านได้อย่างสะดวก มีพื้นที่จอดรถในร่มและลานกว้างหน้าบ้าน 
               พร้อมแสงไฟส่องสว่างโดยรอบ เพิ่มความอุ่นใจตลอดการเข้าพัก
             </p>
+            <a href="#location" class="text-link parking-map-link">
+              ดูแผนที่และการเดินทาง
+              <span aria-hidden="true">→</span>
+            </a>
           </div>
         </div>
       </div>
@@ -506,6 +512,62 @@
       </div>
     </section>
 
+    <!-- Location / Google Map Section -->
+    <section class="section location-section" id="location">
+      <div class="container">
+        <div class="location-grid">
+          <div class="location-info reveal">
+            <p class="section-tag">แผนที่และการเดินทาง</p>
+            <h2>พิกัดบ้านไร่พิมพิกา</h2>
+            <p class="body-text">
+              ปักหมุดนำทางมายัง <strong>ไร่พิมพิกา เกษตรอินทรีย์</strong> ผ่าน Google Maps ได้โดยตรง 
+              ขับรถเข้ามาจอดภายในบริเวณบ้านพักได้อย่างสะดวกสบาย
+            </p>
+
+            <div class="location-detail-card">
+              <div class="location-pin-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="location-detail-body">
+                <span class="location-detail-label">ชื่อหมุดบน Google Maps</span>
+                <strong class="location-detail-title">ไร่พิมพิกา เกษตรอินทรีย์</strong>
+                <span class="location-coords">พิกัด: 14.623599, 101.382459</span>
+              </div>
+              <button type="button" class="btn-icon-copy" data-copy="14.6235988, 101.3824592" aria-label="คัดลอกพิกัด GPS">
+                คัดลอกพิกัด
+              </button>
+            </div>
+
+            <div class="location-actions">
+              <a href="https://maps.app.goo.gl/85XpixhG1vji2vrZ6" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                </svg>
+                <span>เปิดนำทางใน Google Maps</span>
+              </a>
+              <button type="button" class="btn btn-outline btn-lg" data-copy="https://maps.app.goo.gl/85XpixhG1vji2vrZ6">
+                คัดลอกลิงก์แผนที่
+              </button>
+            </div>
+          </div>
+
+          <div class="location-map-wrap reveal">
+            <iframe
+              class="location-map-frame"
+              src="https://maps.google.com/maps?q=14.6235988,101.3824592&hl=th&z=15&output=embed"
+              title="แผนที่ Google Maps บ้านไร่พิมพิกา (ไร่พิมพิกา เกษตรอินทรีย์)"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact Section -->
     <section class="section contact-section" id="contact">
       <div class="container">
@@ -597,6 +659,8 @@
         <a href="tel:0995965456">โทร 099 596 5456</a>
         <span aria-hidden="true">·</span>
         <a href="https://line.me/R/ti/p/@0995965456" target="_blank" rel="noopener noreferrer">ไลน์ @0995965456</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://maps.app.goo.gl/85XpixhG1vji2vrZ6" target="_blank" rel="noopener noreferrer">แผนที่ Google Maps</a>
       </div>
     </div>
   </footer>
